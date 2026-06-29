@@ -24,6 +24,20 @@ https://food-ordering-website-gamma-six.vercel.app/
 ## 📷 Screenshots
 
 (Add your screenshots here after uploading them.)
+### Home
+![Home](home.png)
+
+### Search
+![Search](searchbar.png)
+
+### Sign In
+![Sign In](sign%20in.png)
+
+### Cart
+![Cart](cart.png)
+
+### Demo Login
+![Demo](demo.png)
 
 ## 🚀 Getting Started
 
